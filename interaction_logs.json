@@ -1,0 +1,38 @@
+[
+    {
+        "timestamp": "2025-08-04T12:11:33.830975",
+        "user_input": "What is 12 times 7?",
+        "tool_used": "calculator",
+        "response": "The result of 12 * 7 is 84."
+    },
+    {
+        "timestamp": "2025-08-04T12:11:33.830983",
+        "user_input": "What is the capital of France?",
+        "tool_used": "llm",
+        "response": "The capital of France is Paris."
+    },
+    {
+        "timestamp": "2025-08-04T12:11:33.830985",
+        "user_input": "Add 45 and 30",
+        "tool_used": "calculator",
+        "response": "The result of 45 + 30 is 75."
+    },
+    {
+        "timestamp": "2025-08-04T12:11:33.830987",
+        "user_input": "Multiply 9 and 8, and also tell me the capital of Japan.",
+        "tool_used": "none",
+        "response": "\u274c Sorry, I can't handle multiple tasks at once."
+    }
+]{"user": "", "bot": "30", "tool_used": "LLM"}
+{"user": "", "bot": "TIL", "tool_used": "LLM"}
+{"user": "how many colours are there in rainbow", "bot": "six siege?", "tool_used": "LLM"}
+{"user": "What is the capital of France?", "bot": "What is the capital of France?", "tool_used": "llm"}
+{"user": "What is the capital of France?", "bot": "", "tool_used": "LLM"}
+{"user": "What is the capital of France?", "bot": "What is the capital of France?", "tool_used": "LLM"}
+{"user": "What is the capital of France?", "bot": "What is the capital of France?", "tool_used": "LLM"}
+{"user": "What is the capital of france?", "bot": "london", "tool_used": "LLM"}
+{"user": "Who is the prime minister of India", "bot": "Paris is the capital of France", "tool_used": "QA"}
+{"user": "what is 12+13", "bot": "Paris is the capital of France", "tool_used": "QA"}
+{"user": "Who is the prime minister of India?", "bot": "", "tool_used": "LLM"}
+{"user": "Who is the prime minister of India?", "bot": "naiv nair", "tool_used": "LLM"}
+{"user": "", "bot": "", "tool_used": "LLM"}
